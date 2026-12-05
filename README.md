@@ -1,12 +1,12 @@
 TWIN TALK
 Technical README
-
-===============================================================
+================================================================
 
 Status: Playtest Prototype  
 Players: 2  
 Estimated duration: 10-20 minutes  
-Optional participant: Housekeeper  
+Optional participant: Housekeeper 
+================================================================
 
 01. OVERVIEW
 
