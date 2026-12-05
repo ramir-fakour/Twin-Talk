@@ -42,15 +42,15 @@ Required materials: A4 paper, scissors, pencil and rubber. Sleeves are recommend
 
 Component checklist
 
-- [ ] 1 playing board
-- [ ] 8 residents (4 White / 4 Black)
-- [ ] 8 Behaviour tiles
-- [ ] 4 object tiles
-- [ ] 8 numbered Seals
-- [ ] 2 Spent markers
-- [ ] 1 round marker (R)
-- [ ] 2 player aids
-- [ ] 1 shared round track
+- 1 playing board
+- 8 residents (4 White / 4 Black)
+- 8 Behaviour tiles
+- 4 object tiles
+- 8 numbered Seals
+- 2 Spent markers
+- 1 round marker (R)
+- 2 player aids
+- 1 shared round track
 
 ================================================================
 
